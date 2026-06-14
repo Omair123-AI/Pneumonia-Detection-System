@@ -1,0 +1,107 @@
+# ============================================================
+#  PneumoniaScan AI — .gitignore
+# ============================================================
+
+# ── Trained Model & Dataset (too large for git) ───────────────
+trained_model/
+dataset/
+
+# ── Backend generated files ───────────────────────────────────
+backend/uploads/
+backend/reports/
+backend/pneumonia.db
+backend/pneumonia.db-shm
+backend/pneumonia.db-wal
+
+# ── Python ────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+parts/
+var/
+sdist/
+develop-eggs/
+.installed.cfg
+lib/
+lib64/
+MANIFEST
+
+# ── Virtual environments ──────────────────────────────────────
+venv/
+env/
+ENV/
+.env
+.venv
+backend/venv/
+backend/env/
+
+# ── Environment variables ─────────────────────────────────────
+.env
+.env.local
+.env.production
+.env.*.local
+*.env
+
+# ── Node / Frontend ───────────────────────────────────────────
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm
+.yarn
+
+# ── IDE & Editor ──────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Jupyter / Colab ───────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Logs ──────────────────────────────────────────────────────
+*.log
+logs/
+flask.log
+
+# ── OS files ──────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# ── Pytest / Coverage ─────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# ── MyPy ──────────────────────────────────────────────────────
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ── Temporary files ───────────────────────────────────────────
+*.tmp
+*.temp
+*.bak
+*.orig
